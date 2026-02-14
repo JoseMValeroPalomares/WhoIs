@@ -1,0 +1,65 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* --- AQUÍ ESTÁ EL CAMBIO IMPORTANTE --- */
+#root {
+  max-width: 100%;       /* Antes era 1280px, ahora usa toda la pantalla */
+  width: 100vw;          /* Asegura el ancho completo */
+  margin: 0;
+  padding: 0.5rem;       /* Reducido de 2rem a 0.5rem para ganar espacio */
+  text-align: center;
+  overflow-x: hidden;    /* Evita scroll lateral innecesario */
+  box-sizing: border-box;
+}
+
+/* Reducir el tamaño de cualquier elemento tipo tarjeta por defecto */
+.card {
+  padding: 0.5em;        /* Reducido de 2em a 0.5em */
+}
+
+/* Estilos originales del logo (los dejo por si los usas en el menú) */
+.logo {
+  height: 4em;           /* Reducido un poco para que no estorbe arriba */
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.read-the-docs {
+  color: #888;
+}
+
